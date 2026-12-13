@@ -103,6 +103,7 @@ ColumnLayout {
 
             Label {
                 Layout.fillWidth: true
+                textFormat: Text.PlainText
                 text: !control.activity ? "" : control.finishing ? control.activity.finishMessage : control.activity.title
                 font.pointSize: LingmoUI.Units.fontSubheading
                 font.weight: Font.DemiBold
@@ -113,6 +114,7 @@ ColumnLayout {
             Label {
                 Layout.fillWidth: true
                 visible: text !== ""
+                textFormat: Text.PlainText
                 text: !control.activity ? "" : control.finishing ? control.activity.title : control.activity.subtitle
                 font.pointSize: LingmoUI.Units.fontBody
                 color: LingmoUI.Theme.secondaryTextColor
@@ -124,6 +126,7 @@ ColumnLayout {
             Label {
                 Layout.fillWidth: true
                 visible: text !== "" && !control.finishing
+                textFormat: Text.PlainText
                 text: control.activity ? control.activity.detail : ""
                 font.pointSize: LingmoUI.Units.fontCaption
                 color: LingmoUI.Theme.secondaryTextColor

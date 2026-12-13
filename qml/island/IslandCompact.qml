@@ -113,6 +113,7 @@ Item {
         Label {
             Layout.alignment: Qt.AlignVCenter
             Layout.maximumWidth: 150
+            textFormat: Text.PlainText
             text: !control.activity ? ""
                   : control.activity.finishing ? control.activity.finishMessage
                   : control.activity.kind === "media" && control.activity.subtitle
